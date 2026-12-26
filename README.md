@@ -1,5 +1,5 @@
-# pfadinet_pretix
-[![Publish Docker image as latest](https://github.com/reon04/pfadinet_pretix/actions/workflows/release.yml/badge.svg)](https://github.com/reon04/pfadinet_pretix/actions/workflows/release.yml)
+# pretix-extended
+[![Publish Docker image as latest](https://github.com/pfadinet/pretix-extended/actions/workflows/release.yml/badge.svg)](https://github.com/pfadinet/pretix-extended/actions/workflows/release.yml)
 
 This Docker image extends the standard [pretix](https://github.com/pretix/pretix)-standalone version with plugins used for the pfadinet pretix.
 
@@ -15,8 +15,8 @@ Deploy the container using docker compose:
 services:
   pretix:
     container_name: pretix
-    image: "ghcr.io/reon04/pfadinet_pretix:latest"y
-    restart: unless-stoppedy
+    image: "ghcr.io/pfadinet/pretix-extended:latest"
+    restart: unless-stopped
     ports:
       - 80:80
     volumes:
